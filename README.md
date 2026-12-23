@@ -7,7 +7,10 @@ Morphe patch bundle (`.mpp`) that unlocks **Google Calculator's** built-in **uni
 | Patch | Description | Default |
 | :--- | :--- | :---: |
 | **Unlock unit converter** | Enables the Rosetta unit & currency converter Phenotype flag (`45810769`), bypasses the `com.google.android.feature.PIXEL_EXPERIENCE` device check, and enables the non-Pixel converter fallback flag (`45814182`) when present. | ✅ |
+| **Unlock Ask Math & custom tools** | Enables the Abacus (Ask Math / Pixel Solver) flags (`45814179`, `45816540`, `45818422`) and bypasses the Pixel device check to reveal the Ask Math button and custom tools (`My tools`) UI. | ✅ |
 | **Bypass GMS SecurityException** | Prevents crashes from GMSCore/DroidGuard `SecurityException` checks when running a re-signed non-root APK. | ✅ |
+
+> **Note:** Unlocking **Ask Math & custom tools** enables the full client-side UI (button, splash screen, bottom sheet, and `My tools`), but Google's remote Gemini backend (`pixelmerlin-pa.googleapis.com`) enforces server-side attestation / Pixel 11 exclusivity for live AI queries.
 
 All fingerprints match on string constants and bytecode signatures rather than obfuscated class names, so the bundle is resilient across Google Calculator 10.x builds.
 

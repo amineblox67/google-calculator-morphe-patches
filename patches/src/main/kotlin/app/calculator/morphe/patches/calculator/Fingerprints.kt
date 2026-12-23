@@ -51,6 +51,45 @@ object NonPixelConverterFallbackFlagFingerprint : Fingerprint(
 )
 
 /**
+ * Matches the Phenotype flag getter for the Abacus (Ask Math / Pixel Solver) master switch (`45814179`).
+ *
+ * In Google Calculator 10.0 this is obfuscated as `jtq.i()Z`.
+ */
+object AbacusMasterFlagFingerprint : Fingerprint(
+    returnType = "Z",
+    parameters = emptyList(),
+    filters = listOf(
+        string("45814179")
+    )
+)
+
+/**
+ * Matches the secondary Abacus (Ask Math / Pixel Solver) Phenotype flag getter (`45816540`).
+ *
+ * In Google Calculator 10.0 this is obfuscated as `jtq.j()Z`.
+ */
+object AbacusSecondaryFlagFingerprint : Fingerprint(
+    returnType = "Z",
+    parameters = emptyList(),
+    filters = listOf(
+        string("45816540")
+    )
+)
+
+/**
+ * Matches the tertiary Abacus (custom tools / My tools) Phenotype flag getter (`45818422`).
+ *
+ * In Google Calculator 10.0 this is obfuscated as `jtq.k()Z`.
+ */
+object AbacusCustomToolsFlagFingerprint : Fingerprint(
+    returnType = "Z",
+    parameters = emptyList(),
+    filters = listOf(
+        string("45818422")
+    )
+)
+
+/**
  * Matches the GMSCore broker connection method that can throw a `SecurityException`
  * when a re-signed non-root APK fails DroidGuard signature verification.
  *

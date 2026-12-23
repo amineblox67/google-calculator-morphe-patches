@@ -5,7 +5,7 @@ import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import app.calculator.morphe.patches.shared.Constants.COMPATIBILITY_GOOGLE_CALCULATOR
 
-private fun MutableMethod.returnEarlyBoolean(value: Boolean) {
+internal fun MutableMethod.returnEarlyBoolean(value: Boolean) {
     val constVal = if (value) "0x1" else "0x0"
     addInstructions(
         0,
